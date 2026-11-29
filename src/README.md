@@ -35,9 +35,9 @@ Cada requisito vive en su propia clase gestora (organización limpia).
 
 ---
 
-## Cumplimiento de la rúbrica (100 %)
+## Desarrollo del trabajo.
 
-### 1. Fundamentos POO y TDA – R1 (20 pts)
+### 1. Fundamentos POO y TDA – R1 
 
 - **Encapsulamiento**: atributos `private`, ID `final`.
 - **TDA**: Mapa.
@@ -45,7 +45,7 @@ Cada requisito vive en su propia clase gestora (organización limpia).
 - **Justificación**: búsqueda por ID en **O(1)** promedio.
 - **Orden arbitrario**: HashMap no garantiza orden de inserción (cumple “orden arbitrario”).
 
-### 2. Modelado de grafo – R2 (20 pts)
+### 2. Modelado de grafo – R2 
 
 - **TDA**: Grafo no dirigido.
 - **Implementación**: `HashMap<String, ArrayList<String>>` (lista de adyacencia).
@@ -57,7 +57,7 @@ Cada requisito vive en su propia clase gestora (organización limpia).
   ```
 - Se demuestra **añadir y eliminar** amistades rápidamente.
 
-### 3. Estructuras lineales restringidas – R3 y R4 (15 pts)
+### 3. Estructuras lineales restringidas – R3 y R4 
 
 - **R3 – Pila (LIFO)**:
   - Implementación: `ArrayDeque<Publicacion>`.
@@ -67,7 +67,7 @@ Cada requisito vive en su propia clase gestora (organización limpia).
   - Alternativa explícita: `Collections.sort()` sobre ArrayList (tal como pide la rúbrica).
   - Se muestra primero la lista **desordenada** y luego la versión **priorizada**.
 
-### 4. Análisis de rendimiento (15 pts)
+### 4. Análisis de rendimiento 
 
 | Operación                        | Estructura            | Complejidad     |
 |----------------------------------|-----------------------|-----------------|
@@ -76,7 +76,7 @@ Cada requisito vive en su propia clase gestora (organización limpia).
 | Publicar (R3)                    | ArrayDeque            | **O(1)**        |
 | Agregar / atender tarea (R4)     | PriorityQueue         | **O(log n)**    |
 
-### 5. Coherencia en la implementación – Código R2 (15 pts)
+### 5. Coherencia en la implementación – Código R2 
 
 El método `agregarAmigo(idA, idB)` realiza la inserción mutua:
 
@@ -87,7 +87,7 @@ amigosB.add(idA);   // B → A
 
 Esto demuestra comprensión del **grafo no dirigido**.
 
-### 6. Documentación y evidencias (15 pts)
+### 6. Documentación y evidencias 
 
 - README con explicación clara del diseño y decisiones.
 - Comentarios técnicos en cada gestor.
@@ -121,7 +121,7 @@ java Main
 
 ## Conclusión
 
-El modelo de datos de **MundoMio** cumple al 100 % con la rúbrica:
+El modelo de datos de **MundoMio** Cumple con:
 
 - Análisis correcto de cada requisito de negocio.
 - Selección justificada de TDA e implementación JCF.
